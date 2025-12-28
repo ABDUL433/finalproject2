@@ -1,0 +1,95 @@
+.vendor-container{width:85%;margin:40px auto;font-family:Arial,sans-serif}
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.add-btn{background:#16a34a;color:#fff;padding:10px 16px;border-radius:6px;border:none;cursor:pointer;font-weight:bold}
+.add-btn:hover{background:#15803d}
+.product-table{width:100%;border-collapse:collapse;background:#fff;box-shadow:0 0 8px #ddd}
+.product-table th,.product-table td{padding:12px;border-bottom:1px solid #ddd}
+.product-table th{background:#f3f4f6}.actions{display:flex;gap:12px}
+.edit-btn{background:#2563eb;color:#fff;padding:6px 14px;border-radius:6px;border:none;cursor:pointer}
+.edit-btn:hover{background:#1e40af}.delete-btn{background:#dc2626;color:#fff;padding:6px 14px;border-radius:6px;border:none;cursor:pointer}
+.delete-btn:hover{background:#991b1b}.empty{text-align:center;color:#666;margin-top:40px}
+.ai-btn{background:#f59e0b;color:#fff;padding:6px 12px;border-radius:6px;border:none;cursor:pointer}
+.ai-btn:hover{background:#b45309}
+
+/* Dark background */
+/* Alert background */
+.alert-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Alert box */
+.alert-box {
+  background: linear-gradient(135deg, #6366f1, #22c55e);
+  color: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 420px;
+  max-width: 90%;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  animation: scaleUp 0.25s ease;
+}
+
+/* Title */
+.alert-box h3 {
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+/* Description */
+.alert-box p {
+  font-size: 15px;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+/* OK Button */
+.alert-btn {
+  margin-top: 20px;
+  background: white;
+  color: #2563eb;
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.alert-btn:hover {
+  background: #f3f4f6;
+}
+
+/* Animation */
+@keyframes scaleUp {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Description button */
+.desc-btn {
+  background: #f59e0b;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.desc-btn:hover {
+  background: #d97706;
+}
+
